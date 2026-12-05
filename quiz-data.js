@@ -6,8 +6,8 @@
   'use strict';
   const characters = [
     { id: 1, name: 'Акакий', fullName: 'Акакий Куролесов', image: './img/1_akakiy.jpg', initials: 'АК' },
-    { id: 2, name: 'Маня Понич', fullName: 'Кокша Маня Понич', image: './img/2_manya.jpg', initials: 'МП' },
-    { id: 3, name: 'Чёрно-белая кокша', fullName: 'Чёрно-белая кокша', image: './img/3_koksha_bw.jpg', initials: 'КК' },
+    { id: 2, name: 'Маня Понич', fullName: 'Кокша Маня Понич', image: './img/2_manya_white.jpg', initials: 'МП' },
+    { id: 3, name: 'Чёрно-белая кокша', fullName: 'Чёрно-белая кокша', image: './img/3_koksha_bw_white.jpg', initials: 'КК' },
     { id: 4, name: 'Артём', fullName: 'Летописный Артём', image: './img/4_artem.jpg', initials: 'ЛА' },
     { id: 5, name: 'Толстомясочка', fullName: 'Толстомясочка', image: './img/5_tolstomyasochka.jpg', initials: 'ТМ' },
     { id: 6, name: 'Пацаноид', fullName: 'Пацаноид', image: './img/6_pacanoid.jpg', initials: 'ПЦ' },
