@@ -45,7 +45,7 @@ test('all seven text-question tag orders match the specification', () => {
   assert.deepEqual(data.questions.map(question => question.step), [1,2,3,4,5,6,7,8,9]);
   assert.deepEqual(data.questions.filter(question => question.kind === 'character').map(q => q.step), [5,8]);
   assert.equal(data.questions[1].delay, 700);
-  assert.equal(data.questions[4].delay, 1100);
+  assert.equal(data.questions[4].delay, 4000);
 });
 
 test('all 81 image-pick pairs survive in the invoice code', () => {
