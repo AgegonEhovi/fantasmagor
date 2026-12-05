@@ -62,6 +62,7 @@ h1:focus, h2:focus { outline: none; }
 .character-photo .fallback-initials { font-size: 1.25rem; }
 .notice { border: 1px solid #8a7b3b; background: #fff8d6; padding: 11px 12px; font-size: .9rem; line-height: 1.5; margin-top: 12px; }
 .notice:focus { outline: none; }
+.selection-notice { position: fixed; z-index: 5; left: 50%; bottom: max(12px, env(safe-area-inset-bottom)); width: calc(100% - 52px); max-width: 424px; margin: 0; transform: translateX(-50%); box-shadow: 2px 2px 0 #4a4a4a; }
 .statusbar { min-height: 29px; margin-top: 2px; border-top: 1px solid #8a8880; background: #bab7af; padding: 7px 8px; font-family: 'Courier New', Consolas, monospace; font-size: .75rem; line-height: 1.45; overflow-wrap: anywhere; }
 .statusbar.invoice { font-weight: 700; letter-spacing: .01em; }
 .processing-log { padding: 13px 12px; min-height: 176px; font-family: 'Courier New', Consolas, monospace; font-size: .87rem; line-height: 1.6; overflow-wrap: anywhere; }

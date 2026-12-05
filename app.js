@@ -139,12 +139,11 @@
 
     if (question.feedback) {
       if (question.step === 5) {
-        const notice = element('p', 'notice', question.feedback);
+        const notice = element('p', 'notice selection-notice', question.feedback);
         notice.setAttribute('role', 'status');
         notice.tabIndex = -1;
         screen.append(notice);
         notice.focus({ preventScroll: true });
-        notice.scrollIntoView({ block: 'nearest', behavior: 'instant' });
       } else setStatus(question.feedback);
     }
     later(advance, question.delay || 160);
