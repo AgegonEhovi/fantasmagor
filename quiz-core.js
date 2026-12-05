@@ -17,12 +17,17 @@
     return { U: 1, X: 3, A: 4, T: 5 }[leader];
   }
   function shuffleCharacters(characters, previousIds = [], random = Math.random) {
-    const copy = characters.slice();
+    const akakiy = characters.find(character => character.id === 1);
+    const copy = characters.filter(character => character.id !== 1);
     for (let i = copy.length - 1; i > 0; i--) {
       const j = Math.floor(random() * (i + 1));
       [copy[i], copy[j]] = [copy[j], copy[i]];
     }
-    if (copy.length > 1 && copy.every((entry, i) => entry.id === previousIds[i])) copy.push(copy.shift());
+    if (akakiy) copy.unshift(akakiy);
+    const firstMovable = akakiy ? 1 : 0;
+    if (copy.length - firstMovable > 1 && copy.every((entry, i) => entry.id === previousIds[i])) {
+      copy.push(copy.splice(firstMovable, 1)[0]);
+    }
     return copy;
   }
   function invoiceNumber(pick1, pick2, random = Math.random) {
