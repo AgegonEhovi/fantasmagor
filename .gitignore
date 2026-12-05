@@ -1,0 +1,4 @@
+dist/
+.openai/
+qa/
+.DS_Store
